@@ -29,7 +29,7 @@
 .src2{margin-top:18px}
 @media(max-width:860px){.find{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){
-  .score{grid-template-columns:1fr 1fr;gap:12px 24px}
+  .score{grid-template-columns:1fr 1fr;gap:12px 20px}.score b{font-size:min(2.6rem,10.5vw);white-space:nowrap}
   .res thead{display:none}
   .res tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding-block:12px}
   .res td{border:0;padding:2px 0}
