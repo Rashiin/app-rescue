@@ -1,0 +1,43 @@
+.rhead{padding-block:clamp(40px,6vw,72px)}
+.rhead h1{max-width:16ch}
+.rhead .lead{max-width:62ch;margin-top:24px}
+.score{display:grid;grid-template-columns:repeat(2,fit-content(50%));gap:12px 64px;margin-top:40px}
+.score div{display:flex;flex-direction:column}
+.score b{font-size:clamp(2.6rem,6vw,4rem);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.score .x b{color:var(--bad)}.score .y b{color:var(--ok)}
+.score p{grid-column:1/-1;max-width:62ch}
+.rsec{padding-bottom:clamp(56px,8vw,88px)}
+.note{margin-top:12px;max-width:62ch}
+.res{margin-top:24px}
+.res th,.res td{padding-block:13px}
+.res td:first-child{font-weight:600}
+.res td:nth-child(n+3){white-space:nowrap;font-weight:700}
+.n0{color:var(--bad)}.n1,.n2{color:#8a5300}.n3{color:var(--ok)}
+.probsec{background:var(--tint);padding-block:clamp(56px,8vw,88px);margin-bottom:clamp(56px,8vw,88px)}
+.find{display:grid;grid-template-columns:1fr 1.15fr;gap:16px 56px;padding-block:36px;border-top:1px solid var(--line)}
+.find:first-child{margin-top:28px}
+.find h3{font-size:1.5rem;line-height:1.2;letter-spacing:-.015em}
+.find p{margin-top:12px}
+.lvl{display:inline-block;font-weight:700;margin:0 0 10px!important;color:var(--bad)}
+.lvl.m{color:#8a5300}
+.talk{background:#fff;border-radius:12px;padding:20px 22px;align-self:start}
+.talk h4{margin:0 0 12px;font-size:.9375rem;color:var(--soft);font-weight:600}
+.talk dl{display:grid;grid-template-columns:62px 1fr;gap:10px 12px}
+.talk dt{font-weight:700}.talk .m{color:var(--green)}
+.cal{border-top:1px solid var(--line);margin-top:16px!important;padding-top:12px}
+.plain{margin-top:18px;padding-left:22px;max-width:70ch}.plain li{margin-block:8px}
+.src2{margin-top:18px}
+@media(max-width:860px){.find{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){
+  .score{grid-template-columns:1fr 1fr;gap:12px 24px}
+  .res thead{display:none}
+  .res tr{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line);padding-block:12px}
+  .res td{border:0;padding:2px 0}
+  .res td:nth-child(-n+2){grid-column:1/-1}
+  .res td:nth-child(3)::before{content:"Before: ";color:var(--soft);font-weight:500}
+  .res td:nth-child(4)::before{content:"After: ";color:var(--soft);font-weight:500}
+  .talk{padding:16px}
+  .talk dl{grid-template-columns:1fr;gap:2px}.talk dd{margin-bottom:10px}
+}
+@media print{.top nav,.contact .acts{display:none}.find{break-inside:avoid}.contact{background:#fff;color:#000}.addr{color:#000}}
+#still .talk{background:var(--tint)}

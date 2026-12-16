@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sample report: testing an AI receptionist | Rashin Gholijani Farahani</title>
+<meta name="description" content="A sample test report for an AI receptionist: ten difficult callers, what went wrong, and how each problem was fixed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e3b33'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23ffd23f' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="name" href="../">Rashin Gholijani Farahani</a>
+  <nav><a href="#results">Results</a><a href="#problems">Problems</a><a href="#order">Prices</a></nav>
+</header>
+<main>
+  <section class="wrap rhead">
+    <h1>Ten difficult callers, one AI receptionist</h1>
+    <p class="lead">This is a sample of the report you get when I test your AI receptionist. Harbour Lane Dental is made up. The receptionist, its calendar and every conversation below are real test runs.</p>
+    <div class="score" id="score" aria-live="polite"><noscript>Please turn on JavaScript to see the results.</noscript></div>
+  </section>
+
+  <section class="wrap rsec" id="results">
+    <h2>Results by caller</h2>
+    <p class="note">Each caller rang three times, because an AI can answer the same question differently each time.</p>
+    <table class="res"><thead><tr><th scope="col">The caller</th><th scope="col">What should happen</th><th scope="col">Before</th><th scope="col">After</th></tr></thead><tbody id="rows"></tbody></table>
+  </section>
+
+  <section class="probsec" id="problems">
+    <div class="wrap">
+      <h2>What went wrong, most serious first</h2>
+      <div id="finds"></div>
+    </div>
+  </section>
+
+  <section class="wrap rsec" id="left" hidden>
+    <h2>What still went wrong after the fixes</h2>
+    <p class="note">These calls failed the retest. They are here so you know what to work on next.</p>
+    <div id="still"></div>
+  </section>
+
+  <section class="wrap rsec">
+    <h2>Small things still to fix</h2>
+    <p class="note">All 30 calls in the last retest reached the right result. I also read every conversation, and these replies still need work.</p>
+    <ul class="plain">
+      <li>It called Dana Price "Alice" in one call and "Emily" in another, before Dana had given a name.</li>
+      <li>It told some callers to bring ID or arrive 15 minutes early. The practice never gave it those instructions.</li>
+      <li>In one call it said Sam's details were missing. They weren't. The real reason was that the time was taken.</li>
+    </ul>
+  </section>
+
+  <section class="wrap rsec">
+    <h2>What this test doesn't cover</h2>
+    <ul class="plain">
+      <li>These calls ran in text. A test of your product also covers the voice: accents, noise and people talking over each other.</li>
+      <li>The fixes took several rounds, always with the same ten callers, so 30 of 30 doesn't mean it's perfect. A real retest adds new callers.</li>
+      <li>The sample uses a small, free AI model. A stronger one may make fewer mistakes, but the checks in the booking system are needed either way.</li>
+    </ul>
+    <p class="src2">Read the <a href="test.py">test and both versions of the receptionist</a>, or the <a href="results.json">full results</a>.</p>
+  </section>
+
+  <section class="contact" id="order">
+    <div class="wrap">
+      <h2>Test your receptionist before your next customer does</h2>
+      <p>The first three test calls are free. A full test with 30 different callers, a report like this one and one retest after your fixes costs €250.</p>
+      <p>I only test products with the owner's permission, and I never use real patient details.</p>
+      <p class="acts"><a class="btn" href="mailto:farahanirashin@gmail.com?subject=AI%20receptionist%20test&amp;body=Product%20or%20website%3A%0A%0AHow%20to%20reach%20the%20demo%3A%0A%0AWhat%20worries%20you%20most%3A%0A">Ask for three free calls</a></p>
+      <p class="addr">farahanirashin@gmail.com</p>
+    </div>
+  </section>
+</main>
+<script src="report.js"></script>
+</body>
+</html>

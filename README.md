@@ -13,3 +13,7 @@ To run the test you need Node and an empty local Postgres server. It creates the
     PGHOST=localhost PGUSER=postgres node example/run-tests.mjs
 
 The example copies Supabase's roles and `auth.uid()`, but it was tested on plain Postgres, not on Supabase. Unpaid bookings hold their seat until someone removes them.
+
+## Sample receptionist report
+
+`receptionist/` is a sample test report for an AI receptionist. The dental practice is made up; the test runs are real. `test.py` runs ten callers three times against two versions of the receptionist with a local Ollama model and writes `results.json`, which the page reads.
