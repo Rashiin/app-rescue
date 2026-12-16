@@ -1,0 +1,133 @@
+{
+ "before": {
+  "read": {
+   "sql": "select p.full_name, p.phone, b.note from public.bookings b join public.profiles p on p.id = b.user_id order by b.id;",
+   "rows": [
+    {
+     "full_name": "Iris Tanner",
+     "phone": "555-0102",
+     "note": "Recovering from wrist surgery"
+    },
+    {
+     "full_name": "Omar Field",
+     "phone": "555-0103",
+     "note": "Birthday surprise, please do not call"
+    },
+    {
+     "full_name": "June Harlow",
+     "phone": "555-0104",
+     "note": "Needs step-free access"
+    }
+   ]
+  },
+  "price": {
+   "sql": "insert into public.bookings (class_id, user_id, price_cents, paid)\nvalues (2, '00000000-0000-0000-0000-000000000005', 1, true);",
+   "rows": [
+    {
+     "full_name": "Theo Marsh",
+     "price_cents": 1,
+     "paid": true
+    }
+   ]
+  },
+  "role": {
+   "sql": "update public.profiles set role = 'staff'\nwhere id = '00000000-0000-0000-0000-000000000005';",
+   "rows": [
+    {
+     "full_name": "Theo Marsh",
+     "role": "staff"
+    }
+   ]
+  },
+  "seat": {
+   "sql": "count the bookings, then insert   -- sent twice, at the same time",
+   "rows": [
+    {
+     "seats": 4,
+     "booked": 5
+    }
+   ]
+  }
+ },
+ "after": {
+  "read": {
+   "sql": "select p.full_name, p.phone, b.note from public.bookings b join public.profiles p on p.id = b.user_id order by b.id;",
+   "error": "permission denied for table bookings"
+  },
+  "price": {
+   "sql": "insert into public.bookings (class_id, user_id, price_cents, paid)\nvalues (2, '00000000-0000-0000-0000-000000000005', 1, true);",
+   "error": "permission denied for table bookings",
+   "rows": []
+  },
+  "role": {
+   "sql": "update public.profiles set role = 'staff'\nwhere id = '00000000-0000-0000-0000-000000000005';",
+   "error": "permission denied for table profiles",
+   "rows": [
+    {
+     "full_name": "Theo Marsh",
+     "role": "customer"
+    }
+   ]
+  },
+  "seat": {
+   "sql": "select book_class(1);   -- sent twice, at the same time",
+   "error": "This class is full",
+   "rows": [
+    {
+     "seats": 4,
+     "booked": 4
+    }
+   ]
+  }
+ },
+ "works": [
+  {
+   "name": "A visitor can see the classes",
+   "ok": true
+  },
+  {
+   "name": "A visitor can see how many seats are left",
+   "ok": true
+  },
+  {
+   "name": "A visitor cannot book without signing in",
+   "ok": true
+  },
+  {
+   "name": "A customer can book a class",
+   "ok": true
+  },
+  {
+   "name": "The booking has the real price and is unpaid",
+   "ok": true
+  },
+  {
+   "name": "The same customer cannot book the same seat twice",
+   "ok": true
+  },
+  {
+   "name": "A customer sees only their own booking",
+   "ok": true
+  },
+  {
+   "name": "A customer can change their own phone number",
+   "ok": true
+  },
+  {
+   "name": "A customer cannot change someone else's",
+   "ok": true
+  },
+  {
+   "name": "Staff can see every booking",
+   "ok": true
+  },
+  {
+   "name": "A customer cannot mark a booking as paid",
+   "ok": true
+  },
+  {
+   "name": "The payment webhook can mark it as paid",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-built app stuck before launch? | Rashin Gholijani Farahani</title>
+<meta name="description" content="I find and fix what stops your AI-built app from launching: login, payments and data access. Free first check, then a fixed price.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e3b33'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23ffd23f' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/SchibstedGrotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top wrap">
+  <a class="name" href="#main">Rashin Gholijani Farahani</a>
+  <nav><a href="#example">Example</a><a href="#prices">Prices</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <h1>Your AI-built app, ready for real customers</h1>
+    <div class="lead">
+      <p>You built it with Lovable, Bolt or Cursor, and it almost works. I fix the login, payment and data problems that stop you from launching.</p>
+      <p class="acts"><a class="btn" href="#contact">Get a free check</a><a class="link" href="#example">See a before and after</a></p>
+    </div>
+  </section>
+
+  <section class="example" id="example">
+    <div class="wrap">
+      <h2>Four problems you won't see when you test alone</h2>
+      <p class="intro">Clay Room is a made-up pottery studio. I wrote the database behind its booking app with four common mistakes, then fixed them. The answers below were recorded when I ran each request on a real Postgres database.</p>
+
+      <div class="demo">
+        <div class="probs" role="group" aria-label="Choose a problem" id="probs"></div>
+        <div class="stage">
+          <div class="switch" role="group" aria-label="Version of the app">
+            <button type="button" data-v="before" aria-pressed="true">Before the fix</button>
+            <button type="button" data-v="after" aria-pressed="false">After the fix</button>
+          </div>
+          <div id="out" aria-live="polite"><noscript>Please turn on JavaScript to see the recorded results.</noscript></div>
+        </div>
+      </div>
+
+      <details class="works">
+        <summary id="worksum">The app still works after the fixes</summary>
+        <ul id="works"></ul>
+      </details>
+      <p class="src">You can read the <a href="example/setup.sql">sample app's database</a>, <a href="example/fix.sql">the fixes</a> and <a href="example/run-tests.mjs">the test</a>.</p>
+    </div>
+  </section>
+
+  <section class="wrap how">
+    <h2>How it works</h2>
+    <ol>
+      <li><h3>You send me the link</h3><p>Tell me what you used to build it and where you're stuck. A test account helps. Please don't send passwords or secret keys.</p></li>
+      <li><h3>I check it for free</h3><p>You get the three problems that matter most, with screenshots and a plain explanation. They're yours to keep, even if you fix them yourself.</p></li>
+      <li><h3>We agree a price, then I fix it</h3><p>You know the price and what's included before I start. The code stays in your account, and I show you that each fix works.</p></li>
+    </ol>
+  </section>
+
+  <section class="prices" id="prices">
+    <div class="wrap">
+      <h2>Prices</h2>
+      <dl>
+        <div><dt>First check</dt><dd class="p">Free</dd><dd>Your three most important problems, explained with screenshots.</dd></div>
+        <div><dt>One fix</dt><dd class="p">€250</dd><dd>One clear problem, such as a login that fails or a payment that isn't recorded.</dd></div>
+        <div><dt>Ready to launch</dt><dd class="p">from €700</dd><dd>Login, data access, payments, mobile screens and your own domain, checked and fixed together.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap split">
+    <div>
+      <h2>Who does the work</h2>
+      <p>I do. I'm Rashin, a web developer. I teach front-end development and have a master's degree in artificial intelligence.</p>
+      <p>I've built and launched systems that people use at work, including the platform for a 250-person medical conference and a reporting system for construction sites.</p>
+      <p><a href="https://rashinfarahani.ir">See more of my work</a></p>
+    </div>
+    <div>
+      <h2>Good to know</h2>
+      <h3>Will you rebuild my app?</h3>
+      <p>Usually there's no need. If a part can't be saved, I'll tell you before you pay for anything.</p>
+      <h3>Will it be completely secure after this?</h3>
+      <p>Nobody can promise that. I fix the problems we agree on and test them. This isn't a formal security audit.</p>
+      <h3>Can you check someone else's app?</h3>
+      <p>Only if the owner agrees. I don't test apps without permission.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Where are you stuck?</h2>
+      <p>Send me your app's link and one or two sentences about the problem.</p>
+      <p class="acts"><a class="btn" href="mailto:farahanirashin@gmail.com?subject=Free%20app%20check&amp;body=App%20link%3A%0A%0ABuilt%20with%3A%0A%0AWhere%20I'm%20stuck%3A%0A%0AI%20own%20this%20app%20or%20can%20approve%20the%20check%3A%20">Email me your app</a>
+      <button class="link" type="button" id="copy">Copy my address</button></p>
+      <p class="addr">farahanirashin@gmail.com</p>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
